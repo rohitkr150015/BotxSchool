@@ -116,8 +116,8 @@ body {
 }
 
 .overlay-logo {
-    width: 130px;
-    height: 130px;
+    width: 100px;
+    height: 100px;
     object-fit: contain;
     margin-bottom: 30px;
     filter: drop-shadow(0 0 30px var(--orange-glow));
@@ -216,8 +216,8 @@ body {
 }
 
 .hero-logo {
-    width: 130px;
-    height: 130px;
+    width: 90px;
+    height: 90px;
     object-fit: contain;
     filter: drop-shadow(0 0 40px var(--orange-glow));
     animation: float 4s ease-in-out infinite;
